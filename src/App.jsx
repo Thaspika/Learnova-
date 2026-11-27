@@ -76,7 +76,7 @@ function App() {
   };
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Learnova-">
       <ScrollToHash />
 
       <Navbar cartItems={cartItems} isLoggedIn={isLoggedIn} />
