@@ -1,0 +1,63 @@
+
+.why-section {
+  padding: 80px 7%;
+  background: #ffffff;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.benefit-card {
+  padding: 30px 22px;
+  text-align: center;
+  background: #faf9ff;
+  border: 1px solid #eee8ff;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.benefit-card:hover {
+  transform: translateY(-7px);
+  background: #f2edff;
+  box-shadow: 0 10px 25px rgba(80, 50, 150, 0.10);
+}
+
+.benefit-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #e9ddff;
+  color: #6c3ce9;
+  font-size: 27px;
+}
+
+.benefit-card h3 {
+  color: #292929;
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.benefit-card p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}
